@@ -1,14 +1,14 @@
 # NAME: GFW
 # SOURCE: MetaCubeX/meta-rules-dat
-# UPDATED: 2026-12-19 01:27:36 UTC
+# UPDATED: 2026-12-20 01:13:10 UTC
 # DOMAIN: 0
-# DOMAIN-SUFFIX: 4471
+# DOMAIN-SUFFIX: 4474
 # DOMAIN-KEYWORD: 0
 # DOMAIN-REGEX: 0
-# TOTAL: 4471
+# TOTAL: 4474
 
 DOMAIN-SUFFIX,kik.com
-DOMAIN-SUFFIX,poskotanews.com
+DOMAIN-SUFFIX,slacker.com
 DOMAIN-SUFFIX,zzcloud.me
 DOMAIN-SUFFIX,1000giri.net
 DOMAIN-SUFFIX,10beasts.net
@@ -299,7 +299,7 @@ DOMAIN-SUFFIX,askstudent.com
 DOMAIN-SUFFIX,askynz.net
 DOMAIN-SUFFIX,zhangzhehan.net
 DOMAIN-SUFFIX,zhangtianliang.com
-DOMAIN-SUFFIX,assembla.com
+DOMAIN-SUFFIX,kichiku-doujinko.com
 DOMAIN-SUFFIX,zeronet.io
 DOMAIN-SUFFIX,zerohedge.com
 DOMAIN-SUFFIX,assimp.org
@@ -617,7 +617,7 @@ DOMAIN-SUFFIX,business.page
 DOMAIN-SUFFIX,businessinsider.com
 DOMAIN-SUFFIX,yobit.net
 DOMAIN-SUFFIX,busu.org
-DOMAIN-SUFFIX,kichiku-doujinko.com
+DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,buzzorange.com
 DOMAIN-SUFFIX,buzzsprout.com
 DOMAIN-SUFFIX,bvpn.com
@@ -1143,6 +1143,7 @@ DOMAIN-SUFFIX,eesti.ee
 DOMAIN-SUFFIX,eevpn.com
 DOMAIN-SUFFIX,efksoft.com
 DOMAIN-SUFFIX,efukt.com
+DOMAIN-SUFFIX,ehgt.org
 DOMAIN-SUFFIX,eic-av.com
 DOMAIN-SUFFIX,eireinikotaerukai.com
 DOMAIN-SUFFIX,eksisozluk.com
@@ -2155,6 +2156,7 @@ DOMAIN-SUFFIX,itch.io
 DOMAIN-SUFFIX,itemfix.com
 DOMAIN-SUFFIX,itiger.com
 DOMAIN-SUFFIX,itigerup.com
+DOMAIN-SUFFIX,itsacg.com
 DOMAIN-SUFFIX,itshidden.com
 DOMAIN-SUFFIX,itweet.net
 DOMAIN-SUFFIX,iuhrdf.org
@@ -2251,9 +2253,9 @@ DOMAIN-SUFFIX,keycdn.com
 DOMAIN-SUFFIX,kfor.com
 DOMAIN-SUFFIX,khatrimaza.org
 DOMAIN-SUFFIX,vpnsecure.me
-DOMAIN-SUFFIX,buygpt.pro
-DOMAIN-SUFFIX,0rz.tw
-DOMAIN-SUFFIX,nytcn.me
+DOMAIN-SUFFIX,assembla.com
+DOMAIN-SUFFIX,tigerbbs.com
+DOMAIN-SUFFIX,pandora.com
 DOMAIN-SUFFIX,kimootoko.net
 DOMAIN-SUFFIX,kindle4rss.com
 DOMAIN-SUFFIX,kindleren.com
@@ -2723,6 +2725,7 @@ DOMAIN-SUFFIX,nfsc.press
 DOMAIN-SUFFIX,nfscofficial.com
 DOMAIN-SUFFIX,nftstorage.link
 DOMAIN-SUFFIX,nga.mil
+DOMAIN-SUFFIX,nhentai.com
 DOMAIN-SUFFIX,nhentai.net
 DOMAIN-SUFFIX,vid.me
 DOMAIN-SUFFIX,nic.gov
@@ -2786,7 +2789,7 @@ DOMAIN-SUFFIX,nyaa.si
 DOMAIN-SUFFIX,nybooks.com
 DOMAIN-SUFFIX,nypost.com
 DOMAIN-SUFFIX,nyt.com
-DOMAIN-SUFFIX,killwall.com
+DOMAIN-SUFFIX,nytcn.me
 DOMAIN-SUFFIX,nytco.com
 DOMAIN-SUFFIX,nyti.ms
 DOMAIN-SUFFIX,nytimes.com
@@ -2896,7 +2899,7 @@ DOMAIN-SUFFIX,pandafan.pub
 DOMAIN-SUFFIX,pandapow.co
 DOMAIN-SUFFIX,pandavpn-jp.com
 DOMAIN-SUFFIX,pandavpnpro.com
-DOMAIN-SUFFIX,pandora.com
+DOMAIN-SUFFIX,killwall.com
 DOMAIN-SUFFIX,panoramio.com
 DOMAIN-SUFFIX,pao-pao.net
 DOMAIN-SUFFIX,parkansky.com
@@ -3029,7 +3032,7 @@ DOMAIN-SUFFIX,pornsharing.com
 DOMAIN-SUFFIX,pornstarbyface.com
 DOMAIN-SUFFIX,pornstarclub.com
 DOMAIN-SUFFIX,porntvblog.com
-DOMAIN-SUFFIX,000webhost.com
+DOMAIN-SUFFIX,poskotanews.com
 DOMAIN-SUFFIX,post76.com
 DOMAIN-SUFFIX,post852.com
 DOMAIN-SUFFIX,uyghurpen.org
@@ -3374,7 +3377,7 @@ DOMAIN-SUFFIX,skimtube.com
 DOMAIN-SUFFIX,skybet.com
 DOMAIN-SUFFIX,skyvegas.com
 DOMAIN-SUFFIX,skyxvpn.com
-DOMAIN-SUFFIX,slacker.com
+DOMAIN-SUFFIX,0rz.tw
 DOMAIN-SUFFIX,slashine.onl
 DOMAIN-SUFFIX,sleazyfork.org
 DOMAIN-SUFFIX,slheng.com
@@ -3727,7 +3730,7 @@ DOMAIN-SUFFIX,tibettimes.net
 DOMAIN-SUFFIX,tibettruth.com
 DOMAIN-SUFFIX,tibetwrites.org
 DOMAIN-SUFFIX,tigerbbs.cn
-DOMAIN-SUFFIX,tigerbbs.com
+DOMAIN-SUFFIX,000webhost.com
 DOMAIN-SUFFIX,tigerbrokers.com
 DOMAIN-SUFFIX,tigerbrokers.net
 DOMAIN-SUFFIX,tigerbrokers.nz
